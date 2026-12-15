@@ -212,6 +212,11 @@ grafico_linhas = (
             alt.value(5),
             alt.value(2),
         ),
+        opacity=alt.condition(
+            alt.datum.Fonte == "Solar",
+            alt.value(1),
+            alt.value(0.55),
+        ),
         tooltip=[
             alt.Tooltip("ano_mes:T", title="Mês"),
             alt.Tooltip("Fonte:N"),
